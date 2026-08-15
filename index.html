@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>باران نیکراه — فیلم‌ساز، راوی، مجری</title>
+    <meta
+      id="metaDesc"
+      name="description"
+      content="باران نیکراه؛ فیلم‌ساز، گوینده و راوی اهل گیلان. کارگردان فیلم کوتاه «این صداها واقعی‌ست» و راوی کتاب صوتی."
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%239ec9d6' d='M16 3c.4 4 8 12.2 8 18a8 8 0 1 1-16 0C8 15.2 15.6 7 16 3z'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Nastaliq+Urdu:wght@400;600&family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <div class="loader" id="loader">
+      <p class="loader__whisper" data-i18n="loaderWhisper">اتاق تاریک است.</p>
+      <p class="loader__line" data-i18n="loaderLine">با گوش راه برو.</p>
+    </div>
+
+    <header class="nav">
+      <a class="nav__mark" href="#top" data-i18n="navMark">باران</a>
+      <nav class="nav__links">
+        <a href="#about" data-i18n="navAbout">حضور</a>
+        <a href="#voice" data-i18n="navVoice">صدا</a>
+        <a href="#gallery" data-i18n="navGallery">گالری</a>
+        <a href="#film" data-i18n="navFilm">فیلم</a>
+        <a href="#awards" data-i18n="navAwards">جشنواره</a>
+      </nav>
+      <div class="nav__end">
+        <button class="nav__lang" id="langToggle" type="button" data-i18n="langBtn">EN</button>
+        <a class="nav__ig" href="https://instagram.com/baran_nikrah" target="_blank" rel="noopener">@baran_nikrah</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <figure class="hero__portrait">
+          <img
+            src="img/baran-01.jpg"
+            alt="باران نیکراه هنگام روایت روی صحنه، کنار ارکستر"
+            data-i18n-alt="heroAlt"
+          />
+        </figure>
+        <div class="hero__copy">
+          <p class="hero__kicker">
+            <span>Gilan</span>
+            <span class="dot"></span>
+            <span>Voice</span>
+            <span class="dot"></span>
+            <span>Cinema</span>
+          </p>
+          <h1 class="hero__name" data-i18n="heroName">باران نیکراه</h1>
+          <p class="hero__roles" data-i18n="heroRoles">فیلم‌ساز · راوی · مجری</p>
+          <p class="hero__en" data-i18n="heroSub">Baran Nikrah</p>
+        </div>
+        <a class="hero__scroll" href="#about">
+          <span data-i18n="heroScroll">پایین بیا</span>
+          <i></i>
+        </a>
+      </section>
+
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack"></div>
+      </section>
+
+      <section class="quote" id="quote">
+        <blockquote>
+          <p data-i18n="quote">خواندن صوتی کتاب، فقط بلندخوانی نیست؛ نوعی هم‌زیستی با جمله‌هاست.</p>
+          <cite data-i18n="quoteCite">باران نیکراه — ایبنا</cite>
+        </blockquote>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about__index" data-i18n="n01">۰۱</div>
+        <div class="about__copy">
+          <p class="eyebrow" data-i18n="aboutEyebrow">از گیلان تا قاب سینما</p>
+          <h2 data-i18n="aboutTitle">بارانی که صدا شد، بعد تصویر.</h2>
+          <p data-i18n="aboutP1">
+            باران نیکراه بیستم دی ۱۳۶۷ در گیلان به دنیا آمد؛ جایی که باران فقط هوا نیست، بخشی از زبان است.
+            دکتری فیزیک اتمی و مولکولی خواند — لیزر و پلاسما — و هم‌زمان صدا را انتخاب کرد.
+            از اجرای همایش‌های دانشجویی در دانشگاه گیلان شروع کرد، به نریشن رسید، و بعد قاب تلویزیون:
+            «نسیم دانش» شبکه نسیم، «سوتکا» شبکه گیلان.
+          </p>
+          <p data-i18n="aboutP2">
+            دکلمه‌های کوتاهش در اینستاگرام او را به صدایی آشنا تبدیل کرد.
+            بعدتر، اجرای دوزبانهٔ اختتامیهٔ سی‌وهفتمین جشنواره جهانی فیلم فجر و اجرای بیست‌وسومین جشن حافظ
+            نشان داد که حضور روی صحنه برای او همان دقت آزمایشگاه است: ریتم، مکث، نور.
+          </p>
+        </div>
+        <aside class="about__facts">
+          <figure class="about__photo">
+            <img src="img/baran-02.jpg" alt="باران نیکراه پشت استند اجرا، در حال خواندن متن" data-i18n-alt="aboutPhotoAlt" />
+          </figure>
+          <article>
+            <span data-i18n="factBorn">زاده</span>
+            <strong data-i18n="factBornVal">گیلان · ۲۰ دی ۱۳۶۷</strong>
+          </article>
+          <article>
+            <span data-i18n="factLang">زبان</span>
+            <strong data-i18n="factLangVal">فارسی و انگلیسی</strong>
+          </article>
+          <article>
+            <span data-i18n="factStudy">دانش</span>
+            <strong data-i18n="factStudyVal">فیزیک اتمی و مولکولی</strong>
+          </article>
+          <article>
+            <span data-i18n="factPath">مسیر</span>
+            <strong data-i18n="factPathVal">صدا ← تصویر</strong>
+          </article>
+        </aside>
+      </section>
+
+      <section class="voice" id="voice">
+        <div class="voice__index" data-i18n="n02">۰۲</div>
+        <div class="voice__head">
+          <p class="eyebrow" data-i18n="voiceEyebrow">اتاق تاریک</p>
+          <h2 data-i18n="voiceTitle">صدا، قبل از تصویر می‌آید.</h2>
+        </div>
+        <div class="wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="voice__grid">
+          <article class="card">
+            <small data-i18n="cardNarration">روایت</small>
+            <h3 data-i18n="cardBook">تصرف عدوانی</h3>
+            <p data-i18n="cardBookP">
+              نخستین کتاب صوتی‌اش، رمان لنا آندرشون.
+              خودش گفته ضبط رمان مثل نفس کشیدن در ریتمی مشخص است —
+              مسئولیت نسبت به متن، و کشف این‌که صدا چطور فضا می‌سازد.
+            </p>
+          </article>
+          <article class="card">
+            <small data-i18n="cardStage">صحنه</small>
+            <h3 data-i18n="cardFest">فجر و حافظ</h3>
+            <p data-i18n="cardFestP">
+              اجرای اختتامیه جشنواره جهانی فیلم فجر به دو زبان،
+              و میزبانی بیست‌وسومین جشن حافظ.
+              حضور رسمی، با همان نرمی دکلمه.
+            </p>
+          </article>
+          <article class="card">
+            <small data-i18n="cardNet">شبکه</small>
+            <h3 data-i18n="cardRecite">دکلمه</h3>
+            <p data-i18n="cardReciteP">
+              پیش از سینما، صدا در حلقه‌های کوتاه اینستاگرام نشست.
+              میلیون‌ها نفر او را اول با لحن شناختند، بعد با تصویر.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <div class="gallery__head">
+          <div class="awards__index" data-i18n="n03">۰۳</div>
+          <div>
+            <p class="eyebrow" data-i18n="galleryEyebrow">قاب‌ها</p>
+            <h2 data-i18n="galleryTitle">صورتی که صدا از آن بیرون می‌آید.</h2>
+          </div>
+        </div>
+        <div class="gallery__grid">
+          <button class="gallery__item gallery__item--wide" type="button" data-index="0">
+            <img src="img/baran-01.jpg" alt="باران نیکراه کنار میکروفون و ارکستر" />
+            <span data-i18n="cap1">روایت روی صحنه</span>
+          </button>
+          <button class="gallery__item" type="button" data-index="1">
+            <img src="img/baran-02.jpg" alt="باران نیکراه در حال خواندن متن اجرا" />
+            <span data-i18n="cap2">هم‌زیستی با جمله‌ها</span>
+          </button>
+          <button class="gallery__item" type="button" data-index="2">
+            <img src="img/baran-03.jpg" alt="باران نیکراه هنگام اجرا با رهبر ارکستر" />
+            <span data-i18n="cap3">کنسرت رستم‌زاد</span>
+          </button>
+        </div>
+        <div class="gallery__portraits">
+          <button class="gallery__item" type="button" data-index="3">
+            <img src="img/baran-04.png" alt="پرتره باران نیکراه در فضای باز" />
+            <span data-i18n="cap4">نگاه مستقیم</span>
+          </button>
+          <button class="gallery__item" type="button" data-index="4">
+            <img src="img/baran-05.png" alt="پرتره استودیویی باران نیکراه" />
+            <span data-i18n="cap5">پرتره</span>
+          </button>
+          <button class="gallery__item" type="button" data-index="5">
+            <img src="img/baran-06.png" alt="باران نیکراه پشت میکروفون" />
+            <span data-i18n="cap6">پشت میکروفون</span>
+          </button>
+        </div>
+        <p class="gallery__credit" data-i18n="galleryCredit">
+          عکس‌های صحنه از کنسرت رستم‌زاد — خبرگزاری مهر، سمیرا صدرنژاد · پرتره‌ها از آرشیو شخصی
+        </p>
+      </section>
+
+      <section class="film" id="film">
+        <div class="film__frame">
+          <div class="film__body">
+            <p class="film__year">۲۰۲۶ · SHORT FILM</p>
+            <h2 class="film__title" data-i18n="filmTitle">این صداها واقعی‌ست</h2>
+            <p class="film__en" data-i18n="filmSub">These Sounds Are Real</p>
+            <p class="film__logline" data-i18n="filmLog">
+              نخستین تجربهٔ کارگردانی و نویسندگی باران نیکراه؛
+              درامی اجتماعی دربارهٔ تجربهٔ زیستهٔ زنان و دختران در ساختارهای متناقض جامعه.
+              تهیه‌کنندگی مشترک با هدی زین‌العابدین.
+              بازی: هدی زین‌العابدین و درین افشاریان.
+            </p>
+            <ul class="film__credits">
+              <li><span data-i18n="creditDir">کارگردان</span> باران نیکراه</li>
+              <li><span data-i18n="creditWri">نویسنده</span> باران نیکراه</li>
+              <li><span data-i18n="creditPro">تهیه‌کننده</span> باران نیکراه · هدی زین‌العابدین</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="awards" id="awards">
+        <div class="awards__index" data-i18n="n04">۰۴</div>
+        <p class="eyebrow" data-i18n="awardsEyebrow">مدار جشنواره</p>
+        <h2 data-i18n="awardsTitle">چهار جایزه، چند شهر، یک صدا.</h2>
+        <div class="awards__list">
+          <article>
+            <em data-i18n="awardNo">نروژ</em>
+            <h3>Minimalen</h3>
+            <p data-i18n="awardNoP">جایزه ویژه تماشاگران · Raskin Spirit · ذکر افتخار هیئت داوران</p>
+          </article>
+          <article>
+            <em data-i18n="awardGg">گلدن گریپ</em>
+            <h3>Golden Grape</h3>
+            <p data-i18n="awardGgP">بهترین کارگردانی — نخستین فیلم، نخستین سیمرغ شخصی</p>
+          </article>
+          <article>
+            <em data-i18n="awardLon">لندن</em>
+            <h3>SXSW London</h3>
+            <p data-i18n="awardLonP">نمایش در بخش فیلم جشنواره اس‌ایکس‌اس‌دابلیو لندن ۲۰۲۶</p>
+          </article>
+          <article>
+            <em data-i18n="awardGeo">گرجستان</em>
+            <h3>Tbilisi IFF</h3>
+            <p data-i18n="awardGeoP">حضور در جشنواره بین‌المللی فیلم تفلیس</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="close" id="contact">
+        <p class="close__soft" data-i18n="closeSoft">اگر گوش بدهی،</p>
+        <h2 data-i18n="closeTitle">باران حرف می‌زند.</h2>
+        <a class="close__btn" href="https://instagram.com/baran_nikrah" target="_blank" rel="noopener" data-i18n="closeBtn">
+          دنبال کردن در اینستاگرام
+        </a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p data-i18n="footName">باران نیکراه</p>
+      <p class="foot__en">A cinematic portrait — not an official site.</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox__close" type="button" aria-label="بستن" data-i18n-aria="closeLb">×</button>
+      <button class="lightbox__prev" type="button" aria-label="قبلی" data-i18n-aria="prevLb">‹</button>
+      <figure>
+        <img src="img/baran-01.jpg" alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="lightbox__next" type="button" aria-label="بعدی" data-i18n-aria="nextLb">›</button>
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
